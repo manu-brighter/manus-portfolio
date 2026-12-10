@@ -44,7 +44,7 @@
   "skills": {
     "sectionLabel": "Section 02 · Skills",
     "headline": "Mes domaines de travail.",
-    "subhead": "Ce que je fais au travail, et ce que j’ai appris à côté.",
+    "subhead": "Ce que j’ai utilisé dans mon parcours professionnel et appris dans mes propres projets.",
     "heroSkill": {
       "eyebrow": "Main Stack",
       "name": "PHP · Vue · SQL",
@@ -96,7 +96,7 @@
       {
         "id": "vibecoded",
         "label": "Side Projects",
-        "description": "Appris en construisant mes propres projets. Tourne en production, mais ce n’est pas mon stack au travail.",
+        "description": "J’ai appris ces technologies dans mes propres projets, où je les utilise en production.",
         "weight": "l",
         "items": [
           {
@@ -177,7 +177,7 @@
         "id": "wer-ich-bin",
         "heading": "Qui je suis",
         "body": [
-          "Je suis Manuel, de la région bâloise. Au travail, plongé dans PHP et Vue ; à côté, appareil photo, Photoshop et tout ce qui se joue entre code et image.",
+          "Je suis Manuel, de la région bâloise. Mes spécialités sont PHP et Vue. Je m’intéresse aussi à la photo, à Photoshop et à tout ce qui relie le code à l’image.",
           "De novembre 2021 à novembre 2026, j’ai travaillé chez zvoove Switzerland AG sur des logiciels destinés aux entreprises de travail temporaire. J’ai conçu et développé des interfaces Vue pour des processus complexes, des points d’accès PHP et des intégrations avec synchronisation des données.",
           "J’étais également responsable d’une suite Cypress d’environ 30 tests de validation, de leur écriture et de leur exécution à l’analyse des erreurs. J’ai contribué à la migration vers Playwright. Disponible immédiatement, à 100 %."
         ]

@@ -44,7 +44,7 @@
   "skills": {
     "sectionLabel": "Section 02 · Skills",
     "headline": "My focus.",
-    "subhead": "What I do at work, and what I picked up on the side.",
+    "subhead": "What I’ve used professionally and what I’ve learned through my own projects.",
     "heroSkill": {
       "eyebrow": "Main Stack",
       "name": "PHP · Vue · SQL",
@@ -96,7 +96,7 @@
       {
         "id": "vibecoded",
         "label": "Side Projects",
-        "description": "Learned by building my own projects. Runs in production, just isn't my day-job stack.",
+        "description": "I learned this stack by building my own projects and use it in production there.",
         "weight": "l",
         "items": [
           {
@@ -177,7 +177,7 @@
         "id": "wer-ich-bin",
         "heading": "Who I am",
         "body": [
-          "I’m Manuel, from the Basel region. Deep in PHP and Vue at work, camera, Photoshop and anything between code and image on the side.",
+          "I’m Manuel, from the Basel region. My professional focus is PHP and Vue. Beyond that, I’m into cameras, Photoshop and anything between code and image.",
           "From November 2021 to November 2026, I worked at zvoove Switzerland AG on business software for staffing companies. I designed and built Vue interfaces for complex workflows, developed PHP endpoints and helped maintain integrations and data synchronisation.",
           "I was also responsible for a Cypress suite of around 30 extensive release tests, from writing and running tests to analysing failures. I contributed to the migration to Playwright. Available immediately for a full-time role."
         ]
