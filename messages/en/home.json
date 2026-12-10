@@ -5,7 +5,7 @@
       "status": "Status · Booting"
     },
     "bioStamps": {
-      "role": "zvoove · Full Stack",
+      "role": "Full-Stack Developer",
       "sideProject": "Jogge di Balla · VP",
       "location": "Basel · CH"
     },
@@ -36,15 +36,15 @@
         "value": "Audi S5 B8.5 (tuning project)"
       },
       {
-        "verb": "chasing",
-        "value": "the zvoove ping-pong champion title"
+        "verb": "playing",
+        "value": "ping-pong"
       }
     ]
   },
   "skills": {
     "sectionLabel": "Section 02 · Skills",
     "headline": "My focus.",
-    "subhead": "What I do at work, and what I picked up on the side.",
+    "subhead": "What I’ve used professionally and what I’ve learned through my own projects.",
     "heroSkill": {
       "eyebrow": "Main Stack",
       "name": "PHP · Vue · SQL",
@@ -96,7 +96,7 @@
       {
         "id": "vibecoded",
         "label": "Side Projects",
-        "description": "Learned by building my own projects. Runs in production, just isn't my day-job stack.",
+        "description": "I learned this stack by building my own projects and use it in production there.",
         "weight": "l",
         "items": [
           {
@@ -177,9 +177,9 @@
         "id": "wer-ich-bin",
         "heading": "Who I am",
         "body": [
-          "I’m Manuel, from the Basel region. Deep in PHP and Vue at work, camera, Photoshop and anything between code and image on the side.",
-          "Since November 2021, I’ve worked at zvoove Switzerland AG on business software for staffing companies. I design and build Vue interfaces for complex workflows, develop PHP endpoints and help maintain integrations and data synchronisation.",
-          "I also take responsibility for a Cypress suite of around 30 extensive release tests, from writing and running tests to analysing failures. Migration to Playwright is in progress."
+          "I’m Manuel, from the Basel region. My professional focus is PHP and Vue. Beyond that, I’m into cameras, Photoshop and anything between code and image.",
+          "From November 2021 to November 2026, I worked at zvoove Switzerland AG on business software for staffing companies. I designed and built Vue interfaces for complex workflows, developed PHP endpoints and helped maintain integrations and data synchronisation.",
+          "I was also responsible for a Cypress suite of around 30 extensive release tests, from writing and running tests to analysing failures. I contributed to the migration to Playwright. Available immediately for a full-time role."
         ]
       },
       {
@@ -209,7 +209,7 @@
         "id": "off-screen",
         "heading": "Away from the screen",
         "body": [
-          "For wildlife shots I’ll fly solo to Costa Rica or Thailand and then sit in the bushes with the camera for hours. There’s also my Audi S5 tuning project, skiing, snowboarding and diving. At Jogge di Balla, I’m a co-founder and vice president and help with events, photos and videos. And there’s still that zvoove ping-pong champion title to chase."
+          "For wildlife shots I’ll fly solo to Costa Rica or Thailand and then sit in the bushes with the camera for hours. There’s also my Audi S5 tuning project, skiing, snowboarding and diving. At Jogge di Balla, I’m a co-founder and vice president and help with events, photos and videos."
         ]
       }
     ],
@@ -258,7 +258,7 @@
           },
           {
             "label": "zvoove",
-            "year": "2021–"
+            "year": "2021–2026"
           }
         ]
       },
@@ -324,7 +324,7 @@
         },
         "pingpong": {
           "name": "Ping-Pong",
-          "caption": "chasing · zvoove champion title"
+          "caption": "ping-pong · leisure"
         }
       }
     }

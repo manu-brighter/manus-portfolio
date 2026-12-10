@@ -1,14 +1,14 @@
 {
   "cv": {
     "metaTitle": "CV · Manuel Heller",
-    "metaDescription": "Manuel Heller, software developer in the Basel region. PHP, Vue, integrations and test automation. Available from December 2026.",
+    "metaDescription": "Manuel Heller, software developer in the Basel region. PHP, Vue, integrations and test automation. Available immediately.",
     "sectionLabel": "CV",
     "editionStamp": "Edition MMXXVI",
     "calibrationLabel": "Proof",
     "name": "Manuel Heller",
     "role": "Software developer · PHP & Vue",
     "region": "Basel region, Switzerland",
-    "profile": "I build Vue interfaces for complex business processes, the PHP backends and integrations behind them, and own the automated release tests. On the side I develop and run my own web applications where design and code come from one hand. Available from 1 December 2026, full-time.",
+    "profile": "I build Vue interfaces for complex business processes, the PHP backends and integrations behind them, and automated release tests. On the side I develop and run my own web applications where design and code come from one hand. Available immediately for a full-time role.",
     "contactLabel": "Contact",
     "download": {
       "label": "Save as PDF",
@@ -19,7 +19,7 @@
       "label": "Experience",
       "items": [
         {
-          "period": "since 11/2021",
+          "period": "11/2021–11/2026",
           "role": "Application developer (full-stack)",
           "org": "zvoove Switzerland AG",
           "bullets": [
@@ -28,7 +28,7 @@
             "Built a CSV export for a product migration as part of a team: mapped data from multiple databases to the target format, implemented validation and fixed export failures with large or incomplete datasets.",
             "Played a major role in developing and maintaining a Cypress suite of around 30 extensive release tests. Ran tests, analysed failures and fixed issues or coordinated their resolution.",
             "Extended API endpoints for an AI-assisted application and reviewed API contracts, tests and error handling.",
-            "Ongoing Cypress-to-Playwright migration: built a parallel test suite and ported tests; adoption in the regular release process is in preparation."
+            "Contributed to the Cypress-to-Playwright migration by building a parallel test suite and porting tests."
           ]
         },
         {

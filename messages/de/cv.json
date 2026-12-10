@@ -1,14 +1,14 @@
 {
   "cv": {
     "metaTitle": "CV · Manuel Heller",
-    "metaDescription": "Manuel Heller, Softwareentwickler aus der Region Basel. PHP, Vue, Schnittstellen und Testautomatisierung. Verfügbar ab Dezember 2026.",
+    "metaDescription": "Manuel Heller, Softwareentwickler aus der Region Basel. PHP, Vue, Schnittstellen und Testautomatisierung. Per sofort verfügbar.",
     "sectionLabel": "CV",
     "editionStamp": "Edition MMXXVI",
     "calibrationLabel": "Proof",
     "name": "Manuel Heller",
     "role": "Softwareentwickler · PHP & Vue",
     "region": "Region Basel, Schweiz",
-    "profile": "Ich baue Vue-Oberflächen für komplexe Fachprozesse, die PHP-Backends und Schnittstellen dahinter, und verantworte die automatisierten Release-Tests. Privat entwickle und betreibe ich eigene Webanwendungen, bei denen Design und Code aus einer Hand kommen. Verfügbar ab 1. Dezember 2026, Pensum 100 %.",
+    "profile": "Ich entwickle Vue-Oberflächen für komplexe Fachprozesse, die PHP-Backends und Schnittstellen dahinter sowie automatisierte Release-Tests. Privat entwickle und betreibe ich eigene Webanwendungen, bei denen Design und Code aus einer Hand kommen. Per sofort verfügbar, Pensum 100 %.",
     "contactLabel": "Kontakt",
     "download": {
       "label": "Als PDF speichern",
@@ -19,7 +19,7 @@
       "label": "Berufserfahrung",
       "items": [
         {
-          "period": "seit 11/2021",
+          "period": "11/2021–11/2026",
           "role": "Anwendungsentwickler (Full-Stack)",
           "org": "zvoove Switzerland AG",
           "bullets": [
@@ -28,7 +28,7 @@
             "Im Team einen CSV-Export zur Produktmigration entwickelt: Daten aus mehreren Datenbanken auf das Zielformat abgebildet, Validierungen implementiert und Exportabbrüche bei grossen oder unvollständigen Datenbeständen behoben.",
             "Eine Cypress-Suite mit rund 30 umfangreichen Release-Tests massgeblich entwickelt und gepflegt. Testläufe durchgeführt, Fehler ausgewertet und deren Behebung übernommen oder koordiniert.",
             "API-Endpunkte für einen AI-gestützten Assistenten erweitert und technische Reviews zu API-Verträgen, Tests und Fehlerbehandlung durchgeführt.",
-            "Laufende Migration der Cypress-Tests zu Playwright: parallele Testsuite aufgebaut und Tests portiert; Einführung in den regulären Release-Prozess in Vorbereitung."
+            "An der Migration der Cypress-Tests zu Playwright mitgearbeitet, eine parallele Testsuite aufgebaut und Tests portiert."
           ]
         },
         {

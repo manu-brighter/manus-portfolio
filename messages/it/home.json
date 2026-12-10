@@ -5,7 +5,7 @@
       "status": "Status · Booting"
     },
     "bioStamps": {
-      "role": "zvoove · Full Stack",
+      "role": "Full-Stack Developer",
       "sideProject": "Jogge di Balla · VP",
       "location": "Basel · CH"
     },
@@ -36,15 +36,15 @@
         "value": "un’Audi S5 B8.5 (progetto tuning)"
       },
       {
-        "verb": "inseguo",
-        "value": "il titolo di campione di ping-pong di zvoove"
+        "verb": "gioco a",
+        "value": "ping-pong"
       }
     ]
   },
   "skills": {
     "sectionLabel": "Section 02 · Skills",
     "headline": "I miei ambiti di lavoro.",
-    "subhead": "Cosa faccio al lavoro, e cosa ho imparato per conto mio.",
+    "subhead": "Le tecnologie che ho usato professionalmente e quelle che ho imparato nei miei progetti.",
     "heroSkill": {
       "eyebrow": "Main Stack",
       "name": "PHP · Vue · SQL",
@@ -96,7 +96,7 @@
       {
         "id": "vibecoded",
         "label": "Side Projects",
-        "description": "Imparato costruendo progetti miei. Gira in produzione, ma non è il mio stack di lavoro.",
+        "description": "Ho imparato queste tecnologie nei miei progetti, dove le uso in produzione.",
         "weight": "l",
         "items": [
           {
@@ -177,9 +177,9 @@
         "id": "wer-ich-bin",
         "heading": "Chi sono",
         "body": [
-          "Sono Manuel, della regione di Basilea. Al lavoro immerso in PHP e Vue, nel tempo libero fotocamera, Photoshop e tutto ciò che sta tra codice e immagine.",
-          "Da novembre 2021 lavoro presso zvoove Switzerland AG su software per aziende del settore del personale. Progetto e sviluppo interfacce Vue per processi complessi, realizzo endpoint PHP e collaboro alla gestione di integrazioni e sincronizzazione dei dati.",
-          "Mi occupo anche di una suite Cypress con circa 30 test di rilascio estesi, dalla scrittura e dall’esecuzione all’analisi degli errori. La migrazione a Playwright è in corso."
+          "Sono Manuel, della regione di Basilea. Mi occupo soprattutto di PHP e Vue. Mi appassionano anche la fotografia, Photoshop e tutto ciò che unisce codice e immagine.",
+          "Da novembre 2021 a novembre 2026 ho lavorato presso zvoove Switzerland AG su software per aziende del settore del personale. Ho progettato e sviluppato interfacce Vue per processi complessi, realizzato endpoint PHP e contribuito alla gestione di integrazioni e sincronizzazione dei dati.",
+          "Mi sono occupato anche di una suite Cypress con circa 30 test di rilascio, dalla scrittura e dall’esecuzione all’analisi degli errori. Ho contribuito alla migrazione a Playwright. Disponibile da subito, a tempo pieno."
         ]
       },
       {
@@ -209,7 +209,7 @@
         "id": "off-screen",
         "heading": "Lontano dallo schermo",
         "body": [
-          "Per le foto naturalistiche volo anche da solo in Costa Rica o in Thailandia e poi resto per ore tra i cespugli con la fotocamera. Poi ci sono il mio progetto tuning sull’Audi S5, lo sci, lo snowboard e le immersioni. In Jogge di Balla sono cofondatore e vicepresidente e mi occupo anche di eventi, foto e video. E c’è ancora il titolo di campione di ping-pong di zvoove da conquistare."
+          "Per le foto naturalistiche volo anche da solo in Costa Rica o in Thailandia e poi resto per ore tra i cespugli con la fotocamera. Poi ci sono il mio progetto tuning sull’Audi S5, lo sci, lo snowboard e le immersioni. In Jogge di Balla sono cofondatore e vicepresidente e mi occupo anche di eventi, foto e video."
         ]
       }
     ],
@@ -258,7 +258,7 @@
           },
           {
             "label": "zvoove",
-            "year": "2021–"
+            "year": "2021–2026"
           }
         ]
       },
@@ -324,7 +324,7 @@
         },
         "pingpong": {
           "name": "Ping-Pong",
-          "caption": "chasing · titolo di campione zvoove"
+          "caption": "ping-pong · tempo libero"
         }
       }
     }

@@ -1,14 +1,14 @@
 {
   "cv": {
     "metaTitle": "CV · Manuel Heller",
-    "metaDescription": "Manuel Heller, développeur logiciel dans la région de Bâle. PHP, Vue, interfaces et automatisation des tests. Disponible dès décembre 2026.",
+    "metaDescription": "Manuel Heller, développeur logiciel dans la région de Bâle. PHP, Vue, interfaces et automatisation des tests. Disponible immédiatement.",
     "sectionLabel": "CV",
     "editionStamp": "Edition MMXXVI",
     "calibrationLabel": "Proof",
     "name": "Manuel Heller",
     "role": "Développeur logiciel · PHP & Vue",
     "region": "Région de Bâle, Suisse",
-    "profile": "Je construis des interfaces Vue pour des processus métier complexes, les backends PHP et les intégrations derrière, et je suis responsable des tests de release automatisés. À côté, je développe et exploite mes propres applications web, où design et code viennent de la même main. Disponible dès le 1er décembre 2026, à 100 %.",
+    "profile": "Je développe des interfaces Vue pour des processus métier complexes, les backends PHP et les intégrations associés, ainsi que des tests de validation automatisés. À côté, je développe et exploite mes propres applications web, où design et code viennent de la même main. Disponible immédiatement, à 100 %.",
     "contactLabel": "Contact",
     "download": {
       "label": "Enregistrer en PDF",
@@ -19,7 +19,7 @@
       "label": "Expérience professionnelle",
       "items": [
         {
-          "period": "depuis 11/2021",
+          "period": "11/2021–11/2026",
           "role": "Développeur d’applications (full-stack)",
           "org": "zvoove Switzerland AG",
           "bullets": [
@@ -28,7 +28,7 @@
             "Développement en équipe d’un export CSV pour une migration de produit : correspondance des données de plusieurs bases avec le format cible, validations et correction d’échecs d’export sur des données volumineuses ou incomplètes.",
             "Contribution majeure au développement et à la maintenance d’une suite Cypress d’environ 30 tests de validation étendus. Exécution des tests, analyse des échecs et correction ou coordination de leur résolution.",
             "Extension de points d’accès API pour un assistant utilisant l’IA et revues techniques des contrats API, des tests et de la gestion des erreurs.",
-            "Migration de Cypress vers Playwright en cours : création d’une suite parallèle et portage des tests ; intégration au processus régulier de validation en préparation."
+            "Contribution à la migration de Cypress vers Playwright, avec la création d’une suite parallèle et le portage de tests."
           ]
         },
         {

@@ -62,10 +62,6 @@ export function buildJsonLd(locale: Locale, description: string): Record<string,
       copyrightNotice: `© ${SITE.author.name}`,
     },
     jobTitle: "Full-Stack Developer",
-    worksFor: {
-      "@type": "Organization",
-      name: "zvoove Switzerland AG",
-    },
     memberOf: {
       "@type": "Organization",
       name: SITE.joggediballa.name,
