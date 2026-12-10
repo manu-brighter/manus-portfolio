@@ -1,14 +1,14 @@
 {
   "cv": {
     "metaTitle": "CV · Manuel Heller",
-    "metaDescription": "Manuel Heller, sviluppatore software nella regione di Basilea. PHP, Vue, interfacce e test automatizzati. Disponibile da dicembre 2026.",
+    "metaDescription": "Manuel Heller, sviluppatore software nella regione di Basilea. PHP, Vue, interfacce e test automatizzati. Disponibile da subito.",
     "sectionLabel": "CV",
     "editionStamp": "Edition MMXXVI",
     "calibrationLabel": "Proof",
     "name": "Manuel Heller",
     "role": "Sviluppatore software · PHP & Vue",
     "region": "Regione di Basilea, Svizzera",
-    "profile": "Costruisco interfacce Vue per processi aziendali complessi, i backend PHP e le integrazioni dietro, e sono responsabile dei test di rilascio automatizzati. Nel tempo libero sviluppo e gestisco applicazioni web mie, dove design e codice nascono dalla stessa mano. Disponibile dal 1° dicembre 2026, a tempo pieno.",
+    "profile": "Sviluppo interfacce Vue per processi aziendali complessi, i relativi backend PHP e le integrazioni, oltre a test di rilascio automatizzati. Nel tempo libero sviluppo e gestisco applicazioni web mie, dove design e codice nascono dalla stessa mano. Disponibile da subito, a tempo pieno.",
     "contactLabel": "Contatti",
     "download": {
       "label": "Salva in PDF",
@@ -19,7 +19,7 @@
       "label": "Esperienza professionale",
       "items": [
         {
-          "period": "da 11/2021",
+          "period": "11/2021–11/2026",
           "role": "Sviluppatore di applicazioni (full-stack)",
           "org": "zvoove Switzerland AG",
           "bullets": [
@@ -28,7 +28,7 @@
             "Sviluppo in team di un’esportazione CSV per la migrazione di un prodotto: mappatura dei dati di più database nel formato di destinazione, validazioni e correzione degli errori con dati voluminosi o incompleti.",
             "Contributo principale allo sviluppo e alla manutenzione di una suite Cypress con circa 30 test di rilascio estesi. Esecuzione dei test, analisi degli errori e risoluzione o coordinamento delle correzioni.",
             "Estensione di endpoint API per un assistente basato sull’IA e revisioni tecniche di contratti API, test e gestione degli errori.",
-            "Migrazione da Cypress a Playwright in corso: creazione di una suite parallela e conversione dei test; adozione nel normale processo di rilascio in preparazione."
+            "Contributo alla migrazione da Cypress a Playwright, con la creazione di una suite parallela e la conversione dei test."
           ]
         },
         {
